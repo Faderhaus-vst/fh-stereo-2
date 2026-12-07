@@ -1,0 +1,7 @@
+build/
+build-test/
+.vs/
+*.user
+*.log
+snapshots/
+PbStereo2.vst3.zip
